@@ -1,0 +1,13 @@
+telegram-videobot/
+├── bot/
+│   └── bot.py
+├── signaling/
+│   └── server.py
+├── webapp/
+│   ├── index.html
+│   ├── app.js
+│   └── style.css
+├── .gitignore
+├── requirements.txt
+├── README.md
+└── .env.example
