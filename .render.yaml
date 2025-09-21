@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: telegram-videobot
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: BOT_TOKEN
+        fromSecret: BOT_TOKEN
+      - key: WEBAPP_URL
+        fromSecret: WEBAPP_URL
+      - key: SIGNALING_SECRET
+        fromSecret: SIGNALING_SECRET
+      - key: PORT
+        value: 10000
